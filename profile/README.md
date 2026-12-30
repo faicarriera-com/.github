@@ -14,13 +14,12 @@ Qui pubblichiamo **skill AI gratuite e aperte** per studiare le materie dei conc
 | [Enti locali](https://github.com/faicarriera-com/skill-enti-locali) | Chi prepara concorsi in comuni, province e città metropolitane | Tutor AI, 40 quiz con soluzioni, articoli chiave del TUEL (d.lgs. 267/2000), avvisi sulle norme superate, numeri da ricordare, piano di studio in 8 settimane |
 | [Pubblico impiego](https://github.com/faicarriera-com/skill-pubblico-impiego) | Concorsisti PA | Tutor AI, 40 quiz con soluzioni, d.lgs. 165/2001, procedimento disciplinare, codice di comportamento, piano di studio in 8 settimane |
 | [Anticorruzione e trasparenza](https://github.com/faicarriera-com/skill-anticorruzione-trasparenza) | Concorsisti PA | Tutor AI, 40 quiz con soluzioni, l. 190/2012, d.lgs. 33/2013 e 39/2013, PIAO, whistleblowing (d.lgs. 24/2023), piano di studio in 8 settimane |
+| [Informatica](https://github.com/faicarriera-com/skill-informatica-concorsi) | Concorsisti PA | Tutor AI, 40 quiz con soluzioni, informatica di base, reti e sicurezza, office automation, CAD e GDPR, piano di studio in 8 settimane |
+| [Inglese](https://github.com/faicarriera-com/skill-inglese-concorsi) | Concorsisti PA (livelli A2–B2) | Tutor AI, 40 quiz con soluzioni, grammatica, lessico della PA, comprensione e colloquio, piano di studio in 8 settimane |
 
-## Dati aperti
+## Dati aperti e strumenti
+- [Calendario concorsi](https://github.com/faicarriera-com/calendario-concorsi): le scadenze dei concorsi pubblici in formato ICS, nazionali e per regione, da aggiungere a Google Calendar, Apple Calendar o Outlook. Si aggiorna da solo.
 - [Osservatorio concorsi](https://github.com/faicarriera-com/osservatorio-concorsi): i numeri dei concorsi pubblici italiani (bandi aperti, posti, regioni, enti, titoli di studio), un dataset per periodo in JSON e CSV con licenza CC BY 4.0.
-
-## In arrivo
-- Skill di informatica e inglese per i concorsi
-- Calendario aperto delle scadenze dei concorsi, in formato ICS
 
 ## Sito
 [faicarriera.com](https://faicarriera.com/?utm_source=github&utm_medium=referral&utm_campaign=profilo): bandi di concorso aggiornati, quiz e tutor AI.
