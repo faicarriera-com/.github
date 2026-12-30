@@ -9,6 +9,9 @@ Qui pubblichiamo **skill AI gratuite e aperte** per studiare le materie dei conc
 |-------|---------|---------------|
 | [Diritto privato](https://github.com/faicarriera-com/skill-diritto-privato) | Concorsisti PA e studenti universitari | Tutor AI, quiz con soluzioni, articoli chiave del codice civile, piano di studio in 8 settimane |
 
+## Dati aperti
+- [Osservatorio concorsi](https://github.com/faicarriera-com/osservatorio-concorsi): i numeri dei concorsi pubblici italiani (bandi aperti, posti, regioni, enti, titoli di studio), un dataset per periodo in JSON e CSV con licenza CC BY 4.0.
+
 ## In arrivo
 - Diritto costituzionale
 - Ragionamento logico-attitudinale
